@@ -1,0 +1,51 @@
+/*navigations*/
+.nav{
+    padding-top: 50px;
+    padding-left: 770px;
+    padding-bottom:50px;
+    padding-right: 40px;
+}
+.nav-1{
+    padding-top: 15px;
+    padding-left:15px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    text-decoration: none;
+    color: yellow;
+    border-radius: 15px;
+    text-align: center;
+    display: inline-block;
+}
+.nav-1:hover{
+    background-color: rgb(28, 243, 28);
+    color: white;
+    text-align: left;
+}
+
+
+/*the body*/
+.body{
+    background-image: url("../images/about/about1.jpg.jfif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: greenyellow;
+    font-family: sans-serif;
+}
+.main:hover{
+    color: rgb(0, 255, 55);
+}
+p:hover{
+    font-size: 20px;
+}
+.a1{
+    color: rgb(219, 234, 229);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2:hover{
+    color: blue;
+    font-size:28px;
+}
+h3:hover{
+    color: blue;
+    font-size:20px;
+}

@@ -1,0 +1,43 @@
+.nav{
+    padding-top: 35px;
+    padding-left: 700px;
+    padding-bottom: 100px;
+    padding-right: -10px;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 10px;
+    margin-bottom: 100px;
+}
+.nav-1{
+    color: rgb(13, 243, 21);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    font-size: 17px;
+    text-decoration: none;
+    font-family: inter;
+}
+.nav-1:hover{
+    background-color: rgb(27, 12, 243);
+    border-radius: 40px;
+    border: solid rgb(212, 0, 255) 1px;
+    color: black;
+}
+.nav-1:active{
+    background-color: aqua;
+}
+.body{
+    background-image: url("../images/home/home1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.footer{
+    background-color: aquamarine;
+    padding-top: -100px;
+    padding-bottom: -10px;
+    margin-top: -1px;
+}
