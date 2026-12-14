@@ -35,9 +35,19 @@
     background-size: cover;
     background-repeat: no-repeat;
 }
+.main{
+    color:white;
+    font-family: 'Courier New', Courier, monospace;
+    margin-left:10px;
+    margin-right: 10px;
+    padding-top:-120px;
+}
+.main:hover{
+    background-color: black;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 40px;
+}
 .footer{
-    background-color: aquamarine;
-    padding-top: -100px;
-    padding-bottom: -10px;
-    margin-top: -1px;
+    color:blue;
+    text-align: center;
 }
