@@ -28,24 +28,22 @@
     background-image: url("../images/about/about1.jpg.jfif");
     background-size: cover;
     background-repeat: no-repeat;
-    color: greenyellow;
     font-family: sans-serif;
 }
+.body1{
+    color: rgb(210, 201, 201);
+}
 .main:hover{
-    color: rgb(0, 255, 55);
+    color: rgb(118, 244, 55);
+    background-color: black;
+    border-top-left-radius: 1px;
+    border-top-right-radius: 90px;
+    border-bottom-left-radius: 20px;
+    text-align: center;
 }
-p:hover{
-    font-size: 20px;
-}
-.a1{
-    color: rgb(219, 234, 229);
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-h2:hover{
-    color: blue;
-    font-size:28px;
-}
-h3:hover{
-    color: blue;
-    font-size:20px;
+.footer{
+    font-size: 16px;
+    color:rgb(9, 9, 232);
+    font-family: sans-serif;
+    text-align: center;
 }
