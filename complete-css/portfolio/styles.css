@@ -41,7 +41,7 @@ hr{
 }
 
 .main{
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwsIOu_jqNyCssGysc2esJdYldheoAfh0jd06OzDUqLA&s=10);
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwsIOu_jqNyCssGysc2esJdYldheoAfh0jd06OzDUqLA&s=10");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -50,6 +50,7 @@ hr{
     margin-bottom: -15px;
     margin-left: -8px;
     margin-right: -10px;
+    padding-right: 50px;
     padding-left: 10px;
     font-family: Work sans;
     font-size: 16px;
@@ -76,6 +77,8 @@ hr{
     border-top: 10px solid rgb(46, 13, 232);/*dashed, dotted double*/
     border-radius: 5px;
 }
+how to avoid samsung from the screen goinh off after inactive hours
+
 h1{
     font-style: Slab serif;
     color:blueviolet;
