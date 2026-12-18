@@ -1,6 +1,23 @@
+.header{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvmrQ0D_tBa3LoUfF-PGFezyo_i3Zn1q0ijzxeR0LNtg&s=10");
+    background-position: center;
+    background-size:cover;
+    background-attachment: scroll;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 700px;
+    padding-right: 100px;
+    margin-top: -10px;
+    margin-left: -10px;
+    margin-right:-10px;
+    margin-bottom: -10px;
+
+}
 .body{
+    
     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrOQP7NVfJGI-lVWuz1vfCbd2k16cqGLILrjAUmI1dpQ&s=10");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
 }
