@@ -62,20 +62,14 @@
     margin-right:-6px;
     margin-bottom: 10px;
 }
-/*image*/
-/*https://images.unsplash.com/photo-1644088379091-d574269d422f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D*/
-/*https://images.unsplash.com/photo-1780729995785-7ebf683662f9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D*/
 .main{
     
     background-image: url("https://images.unsplash.com/photo-1780729995785-7ebf683662f9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
-    /*
-    background-image: url("https://images.unsplash.com/photo-1644088379091-d574269d422f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
-    */
     background-repeat: no-repeat;
     background-size: cover;
-    background-position: center;
+    background-position: center;   
     background-attachment: fixed;
-    margin-top: -20px;
+    margin-top: -35px;
     margin-left: -8px;
     margin-right: -10px;
     padding-top: -1px;
@@ -83,15 +77,29 @@
     height: 700px;
     color: rgb(4, 244, 24);
 }
-
+.main h2{
+    padding-top: 10px;
+    color: rgb(213, 2, 255);
+    text-align: center;
+    font-size: 40px;
+}
 .projects-showcase{
     color: rgb(255, 255, 255);
     border-radius: 50px;
     padding-top: 10px;
     padding-left: 100px;
     margin-left: 100px;
-    margin-right: 100px;
+    margin-right: 300px;
     border: 1px solid green;
+    
+}
+.projects-showcase:hover{
+    border: solid rgb(246, 250, 0);
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL50qqlC_AW4Opw19rtTkD_O1c5QCT7H8iVOTx6RKdVg&s=10");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
 }
 
 /*footer*/
