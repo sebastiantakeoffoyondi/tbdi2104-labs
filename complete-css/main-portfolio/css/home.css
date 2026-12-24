@@ -1,10 +1,10 @@
 .nav{
     padding-top: 50px;
-    padding-left: 700px;
+    padding-left: 800px;
     padding-right: 10px;
-    padding-bottom: 100px;
-    margin-left: 100px;
-    margin-right: 100px;
+    padding-bottom: 50px;
+    margin-left: 10px;
+    margin-right: 10px;
     margin-top: 10px;
     margin-bottom: 100px;
 }
@@ -18,21 +18,15 @@
     margin-bottom: 10px;
     margin-right: 10px;
     margin-left: 10px;
-    font-size: 17px;
     text-decoration: none;
 }
 .nav-1:hover{
     background-color: rgb(28, 243, 28);
     border-radius: 15px;
     color: white;
-    display: inline-block;
+    /*display: inline-block;*//*was ommited*/
 }
-.nav-1:active{
-    background-color:white;
-    border-radius:15px;
-    color:rgb(255, 0, 183);
-    display: inline-block;
-}
+
 .body{
     background-image: url("https://images.pexels.com/photos/986774/pexels-photo-986774.jpeg");
     background-size: cover;
