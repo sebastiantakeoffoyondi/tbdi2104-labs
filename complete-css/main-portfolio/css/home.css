@@ -3,9 +3,6 @@
     padding-bottom: 50px;
     padding-left: 900px;
     padding-right: 10px;
-}
-
-.header{
     margin-top: -1px;
     margin-left: -8px;
     margin-right: -8px;
@@ -15,25 +12,14 @@
 .nav{
     padding-top: 20px;
     padding-bottom: 20px;
-
-}
-.nav{
     margin: 10px;
-}
-.nav{
     border-radius: 10px;
 }
 
 .nav-1{
     background-color: green;
-}
-.nav-1{
     padding: 10px;
-}
-.nav-1{
     margin: 10px;
-}
-.nav-1{
     border-radius: 10px;
     text-align: center;
     text-decoration: none;
