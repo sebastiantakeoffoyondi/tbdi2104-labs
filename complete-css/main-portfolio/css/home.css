@@ -4,14 +4,46 @@
     padding-left: 900px;
     padding-right: 10px;
 }
-.header{
-    background-color: green;
-}
+
 .header{
     margin-top: -1px;
     margin-left: -8px;
     margin-right: -8px;
     margin-bottom: 10px;
+}
+
+.nav{
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+.nav{
+    margin: 10px;
+}
+.nav{
+    border-radius: 10px;
+}
+
+.nav-1{
+    background-color: green;
+}
+.nav-1{
+    padding: 10px;
+}
+.nav-1{
+    margin: 10px;
+}
+.nav-1{
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    color: whitesmoke;
+}
+.nav:hover{
+    border:1px solid  blue;
+}
+.nav-1:hover{
+    background-color: blue;
 }
 .body{
     background-image: url("https://images.pexels.com/photos/986774/pexels-photo-986774.jpeg");
